@@ -33,7 +33,9 @@ Database visitflow.db dibuat otomatis di folder root + diisi data seed saat pert
 
 Frontend dan backend berjalan dalam satu server: Flask menyajikan file di frontend/ dan endpoint API di /api/....
 
-Tes: python -m pytest backend/tests -q
+## Tes:
+
+python -m pytest backend/tests -q
 
 ## Akun demo
 | Username | Password | Nama Sales |
